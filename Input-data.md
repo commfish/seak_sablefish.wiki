@@ -12,19 +12,19 @@
 ALEX query for srv_bio_data.csv 
 
     BIOLOGICAL DATA >> Age Sex Size Sampled at Sea    
-      Base Table	out_g_bio_effort_age_sex_size  	  						
-      Select Clause	* 			  				
+      Base Table	out_g_bio_effort_age_sex_size 
+      Select Clause	* 			 
      Where Clause	year BETWEEN 1988 AND 2015 AND   
                        species_code = '710' AND   
-                       project_code = '03'																	
+                       project_code = '03'
 
 ALEX query for cpue_srv.csv
 
-SURVEY >> LONGLINE SURVEY - CATCH AND HOOK ACCOUNTING
-  Base Table	out_g_sur_longline_hooks_catch																				
-  Select Clause	*																		
-   Where Clause	project_code = '03' AND year IN (1988:present)																				
- Group By Clause																					
- Order By Clause	year, project_code, trip_no,effort_no,subset_no																				
+    SURVEY >> LONGLINE SURVEY - CATCH AND HOOK ACCOUNTING
+      Base Table	out_g_sur_longline_hooks_catch																				
+      Select Clause	*																		
+      Where Clause	project_code = '03' AND year IN (1988:present)																				
+      Group By Clause																					
+      Order By Clause	year, project_code, trip_no,effort_no,subset_no																				
     
 3. Marked fish tagged and released in the pot survey for recapture in the survey and fishery  
