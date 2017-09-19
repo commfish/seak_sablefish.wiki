@@ -9,7 +9,7 @@
     * CPUE
     * Recapture data from tagged and released fish 
 
-ALEX query for srv_bio_data.csv 
+ALEX query for year_srv_bio_data.csv 
 
     BIOLOGICAL DATA >> Age Sex Size Sampled at Sea    
       Base Table	out_g_bio_effort_age_sex_size 
@@ -18,7 +18,7 @@ ALEX query for srv_bio_data.csv
                        species_code = '710' AND   
                        project_code = '03'
 
-ALEX query for cpue_srv.csv
+ALEX query for year_cpue_srv.csv
 
     SURVEY >> LONGLINE SURVEY - CATCH AND HOOK ACCOUNTING
       Base Table	out_g_sur_longline_hooks_catch																				
