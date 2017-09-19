@@ -11,12 +11,12 @@
 
 ALEX query for srv_bio_data.csv 
 
-BIOLOGICAL DATA >> Age Sex Size Sampled at Sea
+`BIOLOGICAL DATA >> Age Sex Size Sampled at Sea
   Base Table	out_g_bio_effort_age_sex_size							
   Select Clause	*							
  Where Clause	year BETWEEN 1988 AND 2015 AND 
                    species_code = '710' AND 
-                   project_code = '03'																	
+                   project_code = '03'`																	
 
 ALEX query for cpue_srv.csv
 
