@@ -1,11 +1,11 @@
-1. Commercial fishery:  
+1. Commercial fishery (1980 - present):  
     * Total annual catch
     * Age-composition 
     * CPUE  
     * Recapture data from tagged and released fish
 
-2. ADF&G longline survey survey:  
-    * Age-composition
+2. ADF&G longline survey (1988 - present):  
+    * Age, length, and weight composition data
     * CPUE
     * Recapture data from tagged and released fish 
 
